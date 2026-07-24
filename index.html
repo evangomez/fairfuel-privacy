@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FairFuel — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #F6F4EF; --card: #FFFFFF; --ink: #17140F; --ink2: #726B60;
+    --hair: #ECE8E0; --brand: #2F8F5B; --brandDeep: #1F6B41;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 80px; }
+  header { border-bottom: 1px solid var(--hair); padding-bottom: 22px; margin-bottom: 28px; }
+  h1 { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 6px; }
+  .updated { color: var(--ink2); font-size: 14px; font-weight: 600; }
+  h2 {
+    font-size: 19px; font-weight: 800; margin: 34px 0 10px;
+    color: var(--brandDeep);
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 9px; }
+  strong { font-weight: 700; }
+  a { color: var(--brandDeep); font-weight: 600; }
+  .card {
+    background: var(--card); border: 1px solid var(--hair);
+    border-radius: 16px; padding: 20px 22px; margin: 18px 0;
+  }
+  footer { margin-top: 40px; color: var(--ink2); font-size: 13px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --card:#1E1B17; --ink:#F3EFE7; --ink2:#A9A093; --hair:#2A2620; --brand:#4CB37D; --brandDeep:#7FD3A3; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>FairFuel Privacy Policy</h1>
+    <div class="updated">Last updated: July 24, 2026</div>
+  </header>
+
+  <p>FairFuel (“the app”) splits fuel costs among people who share a vehicle by
+  tracking each driver’s trips. This policy explains what data the app handles
+  and what happens to it.</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Location (precise).</strong> GPS readings are recorded
+      <strong>only during an active driving session</strong> — from the moment
+      the app confirms you are driving (your vehicle’s Bluetooth beacon is nearby
+      and you are moving at driving speed) until the session ends. Raw GPS points
+      are used to compute trip distance, idle time, and driving events, and are
+      <strong>deleted from your device as soon as the trip is finalized</strong>.
+      Only trip summaries (start/end time, distance, idle time, estimated fuel,
+      event counts) are kept and synced.</li>
+    <li><strong>Account information.</strong> When you sign in with Apple we
+      receive a stable user identifier and, on first sign-in, your name (used as
+      your display name for cost splits). We never see your password. Email is
+      not stored by the app.</li>
+    <li><strong>Vehicle and fuel data.</strong> Vehicles you add (name, beacon
+      ID, fuel economy) and fill-ups you log (volume, cost, optional odometer).</li>
+    <li><strong>Purchase status.</strong> Whether your account has FairFuel Pro,
+      to unlock Pro features. Payments are processed entirely by Apple.</li>
+  </ul>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>We do <strong>not</strong> sell or share your location or any other data
+      with third parties.</li>
+    <li>We do <strong>not</strong> use your data for advertising or cross-app
+      tracking.</li>
+    <li>We do <strong>not</strong> record location outside an active driving
+      session.</li>
+    <li>We do <strong>not</strong> keep raw GPS breadcrumbs after a trip is
+      summarized.</li>
+  </ul>
+
+  <h2>Where data lives</h2>
+  <ul>
+    <li><strong>On your device:</strong> trip and fuel data is stored in an
+      encrypted-at-rest database protected by iOS file protection. If you use
+      Continue Offline, trips, vehicles, and fuel entries stay on this device and
+      are not synced.</li>
+    <li><strong>On our servers:</strong> trip summaries, fuel entries, vehicles,
+      and memberships are stored with Supabase (our infrastructure provider) so
+      your household members can see shared costs. Access is enforced
+      server-side: only members of a vehicle’s household can read or write its
+      data.</li>
+  </ul>
+
+  <h2>Who can see your data</h2>
+  <p>Only members of your household (people who joined a vehicle with an invite
+  code you or another owner generated) can see your trip summaries and fuel
+  entries for that vehicle. Nobody else, including other FairFuel users, can.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Delete a trip or fuel entry</strong> any time in the app.</li>
+    <li><strong>Delete a vehicle</strong> to stop beacon detection for it.</li>
+    <li><strong>Sign out</strong> to stop syncing.</li>
+    <li><strong>Account deletion:</strong> in the app, go to Garage → Privacy &amp;
+      Support → Delete Account. This <strong>immediately and permanently
+      deletes</strong> your account and your server-side data — your profile,
+      household memberships, and the link between you and any trips or fill-ups —
+      and clears the data stored on this device. Trips you shared remain in the
+      household’s cost split but are no longer linked to you. You can also email
+      us at the address below.</li>
+  </ul>
+
+  <h2>Permissions the app requests</h2>
+  <ul>
+    <li><strong>Location (Always):</strong> to track trips automatically in the
+      background when your vehicle’s beacon is detected.</li>
+    <li><strong>Bluetooth:</strong> to detect when you enter or leave your
+      vehicle.</li>
+    <li><strong>Notifications (optional):</strong> to tell you when a household
+      member logs a fill-up.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <div class="card">
+    Questions or deletion requests:
+    <a href="mailto:tabbygasgroup@gmail.com">tabbygasgroup@gmail.com</a>
+  </div>
+
+  <h2>Changes</h2>
+  <p>We will update this page and the “last updated” date when this policy
+  changes.</p>
+
+  <footer>© 2026 FairFuel. All rights reserved.</footer>
+</div>
+</body>
+</html>
